@@ -216,6 +216,14 @@ section {
   .icon-dark {
     filter: brightness(0) saturate(100%);
   }
+
+  .nav-link:hover {
+    background: #1c34ff;
+    background-clip: border-box;
+    -webkit-background-clip: border-box;
+    -webkit-text-fill-color: #fdfdfd;
+    color: #fdfdfd;
+  }
 }
 
 @keyframes wander-left {

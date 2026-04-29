@@ -23,10 +23,10 @@ const Hero = () => {
         <p className="md:text-2xl text-base mb-3 opacity-90">
           👋 Hi, I&apos;m Preeti
         </p>
-        <h1 className="font-bold leading-[0.88] tracking-tight text-[clamp(2.75rem,10vw,11rem)]">
+        <h1 className="mb-2 font-bold leading-[0.88] tracking-tight text-[clamp(2.50rem,8vw,9rem)]">
           PREETI
         </h1>
-        <h1 className="font-bold leading-[0.88] tracking-tight text-[clamp(2.75rem,10vw,11rem)] -mt-2 md:-mt-4">
+        <h1 className="font-bold leading-[0.88] tracking-tight text-[clamp(2rem,7vw,7.5rem)] -mt-2 md:-mt-4">
           FRONTEND
         </h1>
       </div>
@@ -49,7 +49,7 @@ const Hero = () => {
             alt="accent"
             className="md:w-auto w-12 mb-1 opacity-80"
           />
-          <h1 className="font-bold leading-[0.88] tracking-tight text-right text-[clamp(2.75rem,10vw,11rem)]">
+          <h1 className="font-bold leading-[0.88] tracking-tight text-right text-[clamp(2rem,7vw,7.5rem)]">
             DEVELOPER
           </h1>
         </div>

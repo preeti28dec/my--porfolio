@@ -43,7 +43,7 @@ const Carousel = () => {
       <div className="w-full relative lg:h-[60vh] md:h-[40vh] h-[60vh]">
         <div className="carousel-gradient-left-box md:w-52 w-16 h-full absolute bottom-0 left-0 z-20"></div>
         <div className="carousel-gradient-right-box md:w-52 w-16 h-full absolute bottom-0 right-0 z-20"></div>
-        <div className="absolute w-full -left-[43vw] top-0">
+        <div className="absolute w-full left-[20vw] top-0">
           <div className="flex w-full lg:h-[60vh] md:h-[40vh] h-[60vh] items-center gap-[3vw]">
             {slides.map((slide, index) => (
               <a

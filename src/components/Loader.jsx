@@ -3,17 +3,17 @@ import { useProgress } from "@react-three/drei";
 import gsap from "gsap";
 
 const Loader = () => {
-  const { progress, total } = useProgress();
+  const { progress, active } = useProgress();
 
   useGSAP(() => {
-    if (total === 20 && progress === 100) {
+    if (!active && progress === 100) {
       gsap.to(".loader-screen", {
         y: "-100%",
         duration: 1,
         ease: "power2.inOut",
       });
     }
-  }, [progress]);
+  }, [active, progress]);
 
   return (
     <div className="loader-screen bg-bg w-screen h-dvh fixed top-0 left-0 z-[100]">

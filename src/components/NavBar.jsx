@@ -17,39 +17,30 @@ const NavBar = () => {
           alt="logo"
           className="md:size-12 size-10 object-cover object-center"
         />
-        <div className="md:flex items-center gap-7 hidden">
+        <div className="md:flex items-center gap-2 hidden">
           {navItems.map((item, index) => (
-            <div
+            <a
               key={index}
-              className="relative after:absolute after:bg-gray-200 after:bottom-0 after:left-0 after:h-[2px]
-               after:w-full after:origin-bottom-right after:scale-x-0 hover:after:origin-bottom-left
-                hover:after:scale-x-100 after:transition-transform after:ease-in-out after:duration-300"
+              className="nav-link gradient-title text-lg px-4 py-2 rounded-full transition-all duration-300"
+              href={item.href}
             >
-              <a className="gradient-title text-lg" href={item.href}>
-                {item.name}
-              </a>
-            </div>
+              {item.name}
+            </a>
           ))}
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-4 ml-4">
             <a
               href="/My-Resume.pdf"
               download
-              className="relative bg-blue-300 text-white-50 font-semibold py-2 px-5 rounded-full shadow-lg
-              transition-all duration-300 border-2 border-blue-300 hover:bg-transparent hover:text-blue-300
-              hover:border-blue-300 text-base overflow-hidden group"
+              className="bg-blue-300 hover:bg-pink-100 text-white-50 font-semibold py-2 px-5 rounded-full shadow-lg transition-colors duration-300 text-base"
             >
-              <span className="relative z-10">Download CV</span>
-              <div className="absolute inset-0 bg-blue-300 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+              Download CV
             </a>
             <a
               href="#contact"
               onClick={scrollToContact}
-              className="relative bg-pink-100 text-white-50 font-semibold py-2 px-5 rounded-full shadow-lg
-              transition-all duration-300 border-2 border-pink-100 hover:bg-transparent hover:text-pink-100
-              hover:border-pink-100 text-base overflow-hidden group"
+              className="bg-pink-100 hover:bg-blue-300 text-white-50 font-semibold py-2 px-5 rounded-full shadow-lg transition-colors duration-300 text-base"
             >
-              <span className="relative z-10">Hire Me</span>
-              <div className="absolute inset-0 bg-pink-100 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+              Hire Me
             </a>
           </div>
         </div>
